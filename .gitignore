@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.env/
+
+# SQLite Database (Do not upload local testing data or real sales data to public GitHub)
+pos_system.db
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
